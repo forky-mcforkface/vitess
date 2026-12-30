@@ -29,7 +29,7 @@
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-json-tree": "^0.20.0",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.8",
     "react-tiny-popover": "^8.1.6",
     "react-toastify": "^11.1.0",
     "svgo": "^4.1.0",
